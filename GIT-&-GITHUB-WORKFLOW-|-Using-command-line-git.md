@@ -1,5 +1,4 @@
-# Using command line git
-
+### Clone forked repo to local computer
 
 **Step 1:** Clone your forked repository unto your local computer. Clone URL options explained below:
 
