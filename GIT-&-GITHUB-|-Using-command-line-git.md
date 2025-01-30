@@ -5,7 +5,7 @@
 
 ### Clone forked repo to local computer
 
-**Step 1:** Clone your forked repository unto your local computer. Clone URL options explained below:
+**Step 1:** Open your terminal, clone your forked repository unto your local computer. Clone URL options explained below:
 
 - **HTTPS url option:** If you are using `https` **_clone url_**, the clone command with your url will look like this:
 
