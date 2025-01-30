@@ -1,3 +1,8 @@
+> [!TIP]
+> If you don't have git installed before on your computer, please install git from here: https://git-scm.com/downloads
+
+#
+
 ### Clone forked repo to local computer
 
 **Step 1:** Clone your forked repository unto your local computer. Clone URL options explained below:
