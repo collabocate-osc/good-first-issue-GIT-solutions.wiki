@@ -1,5 +1,6 @@
 > [!TIP]
-> If you don't have git installed before on your computer, please install git from here: https://git-scm.com/downloads
+> - If you don't have git installed before on your computer, please install git from here [git-scm.com/downloads](https://git-scm.com/downloads) or from here [githowto.com](https://githowto.com)
+> - Follow the instruction to setup your git credentials from this page: [githowto.com/more_setup](https://githowto.com/more_setup)
 
 #
 
