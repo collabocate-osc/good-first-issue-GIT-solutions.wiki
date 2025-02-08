@@ -1,5 +1,5 @@
 > [!NOTE]
-> The `SSH` **url** is used in this tutorial. If you are using `HTTPS` **url**, just replace the SSH url with the HTTP url anywhere git urls are used. What's the difference between `SSH` **url** and `HTTPS` **url**? - See [Introduction: using command line git](https://github.com/collabo-community/good-first-issue-solutions/wiki/GIT-&-GITHUB-%7C-Introduction:-using-command-line-git)
+> The `SSH` **url** is used in this tutorial. If you are using `HTTPS` **url**, just replace the `SSH` **url** with the `HTTPS` **url** anywhere git urls are used. What's the difference between `SSH` **url** and `HTTPS` **url**? - See [Introduction: using command line git](https://github.com/collabo-community/good-first-issue-solutions/wiki/GIT-&-GITHUB-%7C-Introduction:-using-command-line-git)
 
 
 #
