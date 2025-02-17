@@ -1,0 +1,3 @@
+#### Git & GitHub good first issue ticket resources
+- [GIT & GITHUB | Introduction: using command line git](https://github.com/collabo-community/good-first-issue-solutions/wiki/GIT-&-GITHUB-%7C-Introduction:-using-command-line-git)
+- [GIT & GITHUB | Syncing your fork with the original repo using git command line](https://github.com/collabo-community/good-first-issue-solutions/wiki/GIT-&-GITHUB-%7C-Syncing-your-fork-with-the-original-repo-using-git-command-line)
