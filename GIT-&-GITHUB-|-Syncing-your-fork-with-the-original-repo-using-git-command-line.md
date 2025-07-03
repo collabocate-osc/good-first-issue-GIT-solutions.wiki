@@ -1,5 +1,5 @@
 > [!NOTE]
-> The `SSH` **url** is used in this tutorial. If you are using `HTTPS` **url**, just replace the `SSH` **url** with the `HTTPS` **url** anywhere git urls are used. What's the difference between `SSH` **url** and `HTTPS` **url**? - See [Introduction: using command line git](https://github.com/collabo-community/good-first-issue-solutions/wiki/GIT-&-GITHUB-%7C-Introduction:-using-command-line-git)
+> The `SSH` **url** is used in this tutorial. If you are using `HTTPS` **url**, just replace the `SSH` **url** with the `HTTPS` **url** anywhere git urls are used. What's the difference between `SSH` **url** and `HTTPS` **url**? - See [Introduction: using command line git](https://github.com/collabocate-osc/good-first-issue-solutions/wiki/GIT-&-GITHUB-%7C-Introduction:-using-command-line-git)
 
 
 #
@@ -25,10 +25,10 @@ By default, the word "origin" is used to point to or identify any repo that you 
 
 ### Setting the original repo as upstream
 
-Go to the original @collabo-community GitHub repository that you forked from, get their clone URL, and use it to add another remote called "upstream":
+Go to the original @collabocate-osc GitHub repository that you forked from, get their clone URL, and use it to add another remote called "upstream":
 
 ````
-git remote add upstream git@github.com:collabo-community/the-repo-name.git
+git remote add upstream git@github.com:collabocate-osc/the-repo-name.git
 ````
 
 Run this command again:
@@ -42,8 +42,8 @@ The result will look like this:
 ````
 origin	git@github.com:your-github-user-name-here-instead/the-repo-name.git (fetch)
 origin	git@github.com:your-github-user-name-here-instead/the-repo-name.git (push)
-upstream  git@github.com:collabo-community/the-repo-name.git (fetch)
-upstream  git@github.com:collabo-community/the-repo-name.git (push)
+upstream  git@github.com:collabocate-osc/the-repo-name.git (fetch)
+upstream  git@github.com:collabocate-osc/the-repo-name.git (push)
 ````
 
 By default, the word "upstream" is used to point to or identify any repo that you do not own and do not have access to manage. Simply put, you do not have access to manage (i.e. push directly to, edit and delete) that repo. The result above also shows fetch and push actions on the upstream too.
