@@ -26,8 +26,7 @@
 > You can get the url to clone the project with, through the green code button in the repository on Github as shown below in the screenshot.
 
 #
-
-<img width="1131" alt="Screenshot 2025-01-30 at 05 18 01" src="https://github.com/user-attachments/assets/a94e9dd4-032d-481e-a553-543c527aef96" />
+<img width="1480" alt="Screenshot 2025-07-03 at 03 30 04" src="https://github.com/user-attachments/assets/80e219dc-24fd-47e9-8bc8-1f001ab000e4" />
 
 #
 
